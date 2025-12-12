@@ -1,0 +1,14 @@
+.image {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid #333;
+}
+
+.hero {
+    background-color: #f0f0f0; /* Light background */
+    padding: 60px 20px;        /* Space around content */
+    text-align: center;  
+    width: 300px;
+    height: auto; 
+}
